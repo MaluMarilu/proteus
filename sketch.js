@@ -25,7 +25,6 @@ const conversionInterval = 60;
 let canvasWidth;
 let canvasHeight;
 
-<<<<<<< HEAD
 // Surveillance square dimensions (randomized each generation)
 let surveillanceSquares = {
   main: { size: 0.6, x: 0, y: 0 },
@@ -51,8 +50,6 @@ const languages = {
 let languageKeys = Object.keys(languages);
 let currentLanguageIndex = 0;
 
-=======
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 // Add responsive sizing parameters
 const BASE_PARAMS = {
   canvasWidth: 1920,  // Base canvas width for scaling
@@ -63,7 +60,6 @@ const BASE_PARAMS = {
   spacing: 25        // Base letter spacing
 };
 
-<<<<<<< HEAD
 // Responsive scaling function
 function updateResponsiveParams() {
   const scaleX = canvasWidth / BASE_PARAMS.canvasWidth;
@@ -85,8 +81,6 @@ function updateResponsiveParams() {
   TEXT_PARAMS.padding = Math.max(20, canvasWidth * 0.02);
 }
 
-=======
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 // Update LETTER_PARAMS to use responsive values
 const LETTER_PARAMS = {
   size: 25,          // Reduced from 35 to 25
@@ -178,7 +172,6 @@ const DRONE_PARAMS = {
 let modulatorOsc;
 let noiseOsc;
 
-<<<<<<< HEAD
 // Function to generate prompt in selected language
 function getPrompt() {
   return `Generate a short futuristic dating profile (maximum 18 lines) in 1st person in ${languages[currentLanguage].name} language. Set after 2090 when time travel is open source. DECOLONIAL APPROACH: Focus on perspectives from the Global South, Indigenous wisdom, and post-colonial futures that challenge Western-centric paradigms.
@@ -193,29 +186,6 @@ Include:
 
 Emphasize: community over individualism, circular time concepts, earth-connection, ancestral wisdom, non-hierarchical relationships, collective healing, indigenous futurism. Challenge colonial concepts of progress, ownership, and linear time. Maximum 18 lines total.`;
 }
-=======
-const prompt = `Generate a very short (max 60 words) but detailed individual dating profile in 1st person. Focus on perspectives from the Global South and decolonial futures. Set in a future after 2085 when time travel became open source.
-
-Include these SPECIFIC details:
-1. Your exact location with local/indigenous name (e.g., Neo-Abya Yala, Tkaronto-2, Digital Alkebulan)
-2. Your precise role in the new economy (e.g., ancestral code weaver, quantum memory curator, decolonial AI trainer)
-3. Personal details (be specific):
-   - Your exact age/life extensions
-   - Clear gender expression/pronouns
-   - Specific relationship style preferences
-   - Unique body modifications or symbiont relationships
-   - 2-3 particular interests/passions
-4. Exact year for meeting and unique date idea incorporating local elements
-
-Must include:
-- At least 2 untranslated words from local languages (with context)
-- Specific cultural practices or traditions
-- Clear relationship intentions
-- Unique personal quirks or characteristics
-- Particular technological augmentations
-
-The profile should feel personal and distinctive, avoiding generic descriptions. Mix ancestral wisdom with future tech in specific ways.`;
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 
 // Add error handling constants
 const ERROR_MESSAGES = {
@@ -661,12 +631,9 @@ const sketch = p => {
     canvasHeight = p.windowHeight;
     p.createCanvas(canvasWidth, canvasHeight);
     
-<<<<<<< HEAD
     // Make canvas responsive and liquid
     p.pixelDensity(1); // Optimize for performance
     
-=======
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
     // Initialize oscillators with proper waveforms
     oscillator = new p5.Oscillator('sine');
     oscillator.amp(0);
@@ -678,7 +645,6 @@ const sketch = p => {
     // Start oscillators
     oscillator.start();
     modulatorOsc.start();
-<<<<<<< HEAD
     
     // Initialize responsive parameters
     updateResponsiveParams();
@@ -692,8 +658,6 @@ const sketch = p => {
     
     // Update responsive parameters
     updateResponsiveParams();
-=======
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
   };
 
   p.draw = function() {
@@ -701,16 +665,11 @@ const sketch = p => {
       // Clear background
       p.background(0);
       
-<<<<<<< HEAD
       // Draw liquid animated background grid
-=======
-      // Draw animated background grid
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
       p.push();
       p.stroke(30);
       p.strokeWeight(0.5);
       const time = p.millis() * 0.001;
-<<<<<<< HEAD
       const gridSize = Math.max(30, Math.min(canvasWidth, canvasHeight) * 0.05);
       
       // Flowing vertical lines
@@ -725,15 +684,6 @@ const sketch = p => {
         const flowOffset = Math.cos(time * 0.6 + i * 0.012) * 10;
         const liquidWave = Math.cos(time * 0.3 + i * 0.01) * 8;
         p.line(liquidWave, i + flowOffset, canvasWidth + liquidWave, i + flowOffset);
-=======
-      for(let i = 0; i < canvasWidth; i += 50) {
-        const offset = Math.sin(time + i * 0.01) * 5;
-        p.line(i, offset, i, canvasHeight + offset);
-      }
-      for(let i = 0; i < canvasHeight; i += 50) {
-        const offset = Math.cos(time + i * 0.01) * 5;
-        p.line(offset, i, canvasWidth + offset, i);
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
       }
       p.pop();
       
@@ -745,7 +695,6 @@ const sketch = p => {
     // Clear background
     p.background(0);
     
-<<<<<<< HEAD
     // Draw liquid, adaptive background grid
     p.push();
     p.stroke(30);
@@ -765,17 +714,6 @@ const sketch = p => {
       const waveOffset = Math.cos(time * 0.4 + i * 0.01) * 6;
       const liquidOffset = Math.cos(time * 0.2 + i * 0.008) * 4;
       p.line(liquidOffset, i + waveOffset, canvasWidth + liquidOffset, i + waveOffset);
-=======
-    // Draw background grid
-    p.push();
-    p.stroke(30);
-    p.strokeWeight(0.5);
-    for(let i = 0; i < canvasWidth; i += 50) {
-      p.line(i, 0, i, canvasHeight);
-    }
-    for(let i = 0; i < canvasHeight; i += 50) {
-      p.line(0, i, canvasWidth, i);
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
     }
     p.pop();
 
@@ -806,15 +744,12 @@ const sketch = p => {
       
       // Draw pixelated image
       drawPixelatedImage(p, currentImage, centerX, centerY, imageSize);
-<<<<<<< HEAD
       
       // Draw AI surveillance recognition squares only during streaming
       if (STREAM_PARAMS.isStreaming) {
         drawSurveillanceOverlay(p, centerX, centerY, imageSize);
       }
       
-=======
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
       p.pop();
       
       // Draw date/time display
@@ -873,13 +808,10 @@ const sketch = p => {
         // Save the current canvas
         p.saveCanvas('proteus_traveler_' + Date.now(), 'png');
       }
-<<<<<<< HEAD
     } else if (p.key === 'l' || p.key === 'L') {
       // Language selection
       currentLanguageIndex = (currentLanguageIndex + 1) % languageKeys.length;
       currentLanguage = languageKeys[currentLanguageIndex];
-=======
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
     }
   };
 
@@ -1033,7 +965,6 @@ async function checkAPIKey() {
 // Update onReady function to check API key
 function onReady() {
   try {
-<<<<<<< HEAD
     // Always create the p5 canvas first
     const mainElt = document.querySelector('main');
     new p5(sketch, mainElt);
@@ -1059,27 +990,6 @@ function onReady() {
     // Still create the canvas even if OpenAI fails
     const mainElt = document.querySelector('main');
     new p5(sketch, mainElt);
-=======
-    openai = new OpenAI({
-      apiKey: openAIKey,
-      dangerouslyAllowBrowser: true
-    });
-
-    // Check API key before proceeding
-    checkAPIKey().then(isValid => {
-      if (!isValid) {
-        console.error("Invalid API key");
-        return;
-      }
-      
-      // Create p5 instance with the sketch
-      const mainElt = document.querySelector('main');
-      new p5(sketch, mainElt);
-    });
-  } catch (error) {
-    console.error("Error initializing OpenAI:", error);
-    document.body.innerHTML = '<div style="color: red; padding: 20px;">Error: Unable to initialize OpenAI. Please check your API key.</div>';
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
   }
 }
 
@@ -1425,7 +1335,6 @@ function displayAttribution(p) {
   p.pop();
 }
 
-<<<<<<< HEAD
 // Add liquid, adaptive landing page display function
 function displayLandingPage(p) {
   const size = Math.min(canvasWidth, canvasHeight) * 0.35;
@@ -1434,13 +1343,6 @@ function displayLandingPage(p) {
   // Call responsive parameter update
   updateResponsiveParams();
   
-=======
-// Add landing page display function
-function displayLandingPage(p) {
-  const size = Math.min(canvasWidth, canvasHeight) * 0.4;
-  const time = p.millis() * 0.001;
-  
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
   p.push();
   p.translate(canvasWidth/2, canvasHeight/2);
   p.textAlign(p.CENTER, p.CENTER);
@@ -1493,21 +1395,14 @@ function displayLandingPage(p) {
   
   p.pop();
   
-<<<<<<< HEAD
   // Liquid, adaptive title with wave effect
   p.fill(0, 255, 255);
   const adaptiveTitleSize = Math.max(32, Math.min(canvasWidth * 0.08, canvasHeight * 0.12));
   p.textSize(adaptiveTitleSize);
-=======
-  // Title with wave effect
-  p.fill(0, 255, 255);
-  p.textSize(64);
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
   const titleText = "PRŌTEÚS";
   let xOffset = -p.textWidth(titleText) / 2;
   
   for (let i = 0; i < titleText.length; i++) {
-<<<<<<< HEAD
     const liquidFlow = Math.sin(time * 1.5 + i * 0.4) * 12;
     const verticalWave = Math.cos(time * 0.8 + i * 0.2) * 6;
     p.text(titleText[i], xOffset, -size * 0.8 + liquidFlow + verticalWave);
@@ -1536,25 +1431,6 @@ function displayLandingPage(p) {
   p.fill(0, 255, 255, langAlpha);
   p.text(`[ PRESS L → SELECT LANGUAGE: ${languages[currentLanguage].name} ]`, 0, size * 0.75);
   
-=======
-    const yOffset = Math.sin(time * 1.2 + i * 0.3) * 8;
-    p.text(titleText[i], xOffset, -size * 0.8 + yOffset);
-    xOffset += p.textWidth(titleText[i]);
-  }
-  
-  // Rest of the text elements...
-  p.textSize(28);
-  const subtitleAlpha = 200 + Math.sin(time) * 55;
-  p.fill(200, subtitleAlpha);
-  p.text("TRANS-TEMPORAL DATING", 0, -size * 0.65);
-  
-  p.textSize(20);
-  const introText = "Connect with time travelers from the future through the Prōteús Portal using Open Source Time Travel Technology.";
-  const introWidth = Math.min(800, canvasWidth * 0.6);
-  p.fill(200);
-  p.text(introText, -introWidth/2, -size * 0.45, introWidth);
-  
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
   // Space instruction with animated arrow
   p.textSize(22);
   const pulseAlpha = 200 + Math.sin(time * 2) * 55;
@@ -1623,7 +1499,6 @@ function displayFixedElements(p) {
   p.drawingContext.shadowBlur = 4;
   p.drawingContext.shadowColor = 'rgba(0, 255, 255, 0.4)';
   
-<<<<<<< HEAD
   // Language selector
   p.textSize(14);
   p.fill(0, 255, 255, 180);
@@ -1634,12 +1509,6 @@ function displayFixedElements(p) {
   p.fill(0, 255, 255, pulseAlpha);
   p.text('[ S → SAVE TRAVELER ]', instructionsX, instructionsY + 20);
   p.text('[ SPACE → OPEN PORTAL ]', instructionsX, instructionsY + 45);
-=======
-  // Instructions with cyberpunk styling
-  p.fill(0, 255, 255, pulseAlpha);
-  p.text('[ S → SAVE TRAVELER ]', instructionsX, instructionsY);
-  p.text('[ SPACE → OPEN PORTAL ]', instructionsX, instructionsY + 25);
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
   
   // Reset alignment for other elements
   p.textAlign(p.LEFT, p.TOP);
@@ -1716,17 +1585,12 @@ async function chat() {
 
     // Generate text content
     const completion = await openai.chat.completions.create({
-<<<<<<< HEAD
       messages: [{ role: "user", content: getPrompt() }],
-=======
-      messages: [{ role: "user", content: prompt }],
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
       model: "gpt-3.5-turbo",
     });
 
     textToShow = completion.choices[0].message.content;
     
-<<<<<<< HEAD
     // Blade Runner noir cinematic portrait prompt
     const imagePrompt = `Create a BLADE RUNNER style hyper-realistic noir black and white portrait. CRITICAL: Must look completely photorealistic, NOT AI-generated.
     
@@ -1743,10 +1607,6 @@ async function chat() {
     MOOD: Dark, mysterious, contemplative, slightly dangerous. Urban dystopian future noir.
     
     Based on this profile: ${textToShow}`;
-=======
-    // Single image prompt for individual portraits
-    const imagePrompt = `Create a noir black and white photorealistic closeup looking directly at the camera Pentax K-3 Mark III Monochrome style. The subject should be from the Global South and also European with diverse ethnic features (Indigenous, African, Asian, Mixed heritage), any body type (thin, full-figured, athletic), any age (young adult to elder), any gender expression. Natural, authentic pose with cool haircut and distinctive style. Grainy film texture, high contrast, dramatic indoor lighting. Could be smiling or contemplative, looking directly at camera. Cyberpunk elements subtle and integrated through minimal tech augmentations, avoid stereotypes. Cinematic portrait lighting emphasizing character. Based on this profile: ${textToShow}`;
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 
     const imageResponse = await openai.images.generate({
       model: "dall-e-3",
@@ -1827,7 +1687,6 @@ function drawPixelatedImage(p, img, centerX, centerY, size) {
   }
 }
 
-<<<<<<< HEAD
 // Function to randomize surveillance square dimensions
 function randomizeSurveillanceSquares() {
   surveillanceSquares = {
@@ -1955,8 +1814,6 @@ function drawSurveillanceOverlay(p, centerX, centerY, imageSize) {
   p.pop();
 }
 
-=======
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 // Add helper function to reset parameters
 function resetParameters() {
   // Reset streaming parameters
@@ -1965,12 +1822,9 @@ function resetParameters() {
   STREAM_PARAMS.streamingText = "";
   STREAM_PARAMS.imageLoaded = false;
   
-<<<<<<< HEAD
   // Randomize surveillance square dimensions for new generation
   randomizeSurveillanceSquares();
   
-=======
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
   // Reset connection parameters
   CONNECTION_PARAMS.isFluctuating = false;
   
