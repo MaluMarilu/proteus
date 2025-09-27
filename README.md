@@ -1,32 +1,18 @@
-<<<<<<< HEAD
 # Proteus: Trans-Temporal Dating Portal  
 **"There is someone for you… in the future"**
-=======
-# Proteus: Trans-Temporal Dating App  
-**“There is someone for you… in the future”**
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 
 <img src="https://github.com/user-attachments/assets/2670f0ab-1463-4cdf-ac1a-70d4b9c10157" alt="Screenshot 2025-01-04 at 3 46 18 PM" width="700">
 
 ## Live App  
-<<<<<<< HEAD
 Check out the live app here: [Proteus: Trans-Temporal Dating Portal](https://proteus-umber.vercel.app/)  
 
 ## Overview  
 *Proteus* is not just a dating app—it's an art-driven portal into speculative futures. This web art piece invites users to connect with time travelers from eras yet to come, whose profiles reflect fluid and dynamic possibilities of identity, labor, relationships, and embodiment. Each interaction becomes an exploration of how boundaries—genetic, disciplinary, national, relational, and corporeal—might dissolve or transform in a distant, evolving world.
-=======
-Check out the live app here: [Proteus: Trans-Temporal Dating App](https://proteus-umber.vercel.app/)  
-
-
-## Overview  
-*Proteus* is not just a dating app—it’s an art-driven portal into speculative futures. This web art piece invites users to connect with time travelers from eras yet to come, whose profiles reflect fluid and dynamic possibilities of identity, labor, relationships, and embodiment. Each interaction becomes an exploration of how boundaries—genetic, disciplinary, national, relational, and corporeal—might dissolve or transform in a distant, evolving world.
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 
 A **decolonial framework** informs the design and narrative of *Proteus*, challenging Eurocentric and hierarchical paradigms of identity, labor, and technology. By foregrounding diverse and non-linear perspectives, it reimagines the future as a space of plurality, mutuality, and fluidity.
 
 ---
 
-<<<<<<< HEAD
 ## 🆕 New Features & Enhancements
 
 ### 🌍 **Multilingual Support**
@@ -71,25 +57,11 @@ Profiles on *Proteus* are designed as narratives of potential futures, embracing
 - **Nations**: Where geopolitical borders blur, and identities become global or even planetary  
 - **Relationships**: Where the kinds of connections—romantic, platonic, communal—break free from traditional molds  
 - **Bodies**: Where the boundaries of the body expand, incorporating biotech, augmented reality, and virtual forms, enabling beings to transcend physical limits  
-=======
-<img src="https://github.com/user-attachments/assets/9da7df98-0cef-435c-b8e9-bd2ef0df5487" alt="Screenshot 2025-01-04 at 3 41 41 PM" width="700">
-
-
-## Key Concept  
-Profiles on *Proteus* are designed as narratives of potential futures, embracing the radical fluidity of:  
-- **Genealogies**: Where heritage and genetic codes are no longer fixed but fluid and collaborative.  
-- **Disciplines**: Where rigid professional or academic boundaries give way to interdisciplinary hybrids.  
-- **Labor**: Where the concept of work transforms with AI and post-scarcity economies, redefining value and productivity.  
-- **Nations**: Where geopolitical borders blur, and identities become global or even planetary.  
-- **Relationships**: Where the kinds of connections—romantic, platonic, communal—break free from traditional molds.  
-- **Bodies**: Where the boundaries of the body expand, incorporating biotech, augmented reality, and virtual forms, enabling beings to transcend physical limits.  
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 
 Each profile speculates how these shifts might manifest, turning every user interaction into a playful yet profound engagement with possible futures.
 
 ---
 
-<<<<<<< HEAD
 ## Features  
 
 ### 1. **Speculative Profiles**  
@@ -115,32 +87,10 @@ Time travelers embody a future of boundless possibilities, with their profiles c
 - **Indigenous Languages**: Includes Kichwa, Nahuatl, Guaraní
 - **European Languages**: English, Spanish, Portuguese, French, German, Turkish
 - **Dynamic Prompts**: AI generation adapts to selected language
-=======
-
-<img src="https://github.com/user-attachments/assets/2fc1efb4-aafd-4e3b-88f1-a1085376896e" alt="Screenshot 2025-01-04 at 3 41 32 PM" width="700">
-
-<img src="https://github.com/user-attachments/assets/6e807ff2-adba-403e-9390-47a665e01517" alt="Screenshot 2025-01-04 at 3 41 41 PM" width="700">
-
-
-## Features  
-1. **Speculative Profiles**:  
-   Time travelers embody a future of boundless possibilities, with their profiles crafted by AI-driven chaining processes:  
-   - **Text**: GPT-4 generates the narrative backbone, speculating on the traveler’s identity, desires, and unique perspective on their trans-temporal journey.  
-   - **Visuals**: DALL-E creates corresponding imagery, translating their story into a visual representation that captures their essence.  
-
-2. **Interactive Portals**:  
-   - Users press the **space bar** to "open a portal" for a time traveler from the future. The system generates a profile and image, inviting users to explore speculative activities, posthumanist futures, and concepts of a borderless society.  
-   - Users can **retrigger the generation** by pressing the **space bar** again, creating new characters and profiles.  
-   - The system also allows users to **export the generated sketch as an image** by pressing the **S** key.  
-
-3. **Chained Generative Systems**:  
-   - The narrative text directly informs the visual AI prompts, creating cohesive, interdisciplinary portraits that feel simultaneously alien and eerily familiar.  
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 
 ---
 
 ## Technical Implementation  
-<<<<<<< HEAD
 - **Vite**: Fast development and build system for modern web apps
 - **p5.js**: Creative coding framework for interactive animations and visual effects
 - **OpenAI API**: Powers both text generation (GPT-3.5) and image creation (DALL-E 3)
@@ -164,8 +114,8 @@ Time travelers embody a future of boundless possibilities, with their profiles c
 ### Installation
 ```bash
 # Clone the repository
-git clone [repository-url]
-cd proteus-main
+git clone https://github.com/marlonbarrios/proteus.git
+cd proteus
 
 # Install dependencies
 npm install
@@ -207,19 +157,10 @@ npm run preview
 - **Kichwa**: Quechua with Andean indigenous wisdom
 - **Nahuatl**: Nahuatl with Mesoamerican cultural perspectives
 - **Guaraní**: Guaraní with South American indigenous frameworks
-=======
-- **Next.js**: Provides the backbone of the web application, enabling robust, server-rendered, and dynamic experiences.  
-- **p5.js**: Animates the portals, evoking the sensation of stepping into another time and space.  
-- **Vite**: Powers fast and modular development for smooth integration of AI tools.  
-- **AI Pipelines**:  
-   - **GPT-4** speculates on the future through layered textual descriptions.  
-   - **DALL-E** translates these descriptions into visuals, capturing the fluidity of identity, labor, and form.  
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 
 ---
 
 ## Roadmap  
-<<<<<<< HEAD
 
 ### **Completed Features** ✅
 - Multilingual support (9 languages)
@@ -244,14 +185,6 @@ The name references the Greek god Proteus, known for his ability to transform en
 A **decolonial lens** further shapes *Proteus*, offering a critique of dominant narratives and envisioning futures informed by multiplicity, intersectionality, and equity. By centering voices and perspectives from the margins, *Proteus* becomes a speculative space for rethinking the future beyond colonial constructs.
 
 *Proteus* envisions a future where the rigid frameworks of today dissolve, offering a playful, artistic lens to explore the potential transformations of humanity, technology, and society. By interacting with the characters and their speculative worlds, users engage in an act of co-creation, imagining futures shaped by their own curiosity and connection.
-=======
-Future enhancements for *Proteus* include:  
-1. **Real-Time Interaction**:  
-   - Allow users to communicate directly with time travelers in real time, exploring their thoughts and perspectives dynamically.  
-
-2. **Lip-Sync Animation**:  
-   - Implement real-time lip-sync technology to animate the travelers’ mouths based on the AI-generated responses, creating a more immersive and engaging experience.  
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 
 ---
 
@@ -260,35 +193,21 @@ Future enhancements for *Proteus* include:
 
 ---
 
-<<<<<<< HEAD
 ## Contributing
 We welcome contributions that align with the decolonial vision of Proteus. Please consider:
 - **Cultural Sensitivity**: Respect for diverse perspectives and identities
 - **Technical Excellence**: Clean, performant, accessible code
 - **Artistic Vision**: Maintaining the speculative, transformative aesthetic
 - **Inclusive Design**: Ensuring accessibility across devices and abilities
-=======
-## Why Proteus?  
-The name references the Greek god Proteus, known for his ability to transform endlessly, a fitting metaphor for a project rooted in the ever-shifting nature of identity and reality.  
-
-A **decolonial lens** further shapes *Proteus*, offering a critique of dominant narratives and envisioning futures informed by multiplicity, intersectionality, and equity. By centering voices and perspectives from the margins, *Proteus* becomes a speculative space for rethinking the future beyond colonial constructs.  
-
-*Proteus* envisions a future where the rigid frameworks of today dissolve, offering a playful, artistic lens to explore the potential transformations of humanity, technology, and society. By interacting with the characters and their speculative worlds, users engage in an act of co-creation, imagining futures shaped by their own curiosity and connection.
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 
 ---
 
 ## Live App  
-<<<<<<< HEAD
 Check out the live app here: [Proteus: Trans-Temporal Dating Portal](https://proteus-umber.vercel.app/)  
-=======
-Check out the live app here: [Proteus: Trans-Temporal Dating App](https://proteus-umber.vercel.app/)  
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
 
 ---
 
 ## Slogan  
-<<<<<<< HEAD
 **"There is someone for you… in the future."**
 
 ---
@@ -296,12 +215,3 @@ Check out the live app here: [Proteus: Trans-Temporal Dating App](https://proteu
 *Step through. The boundaries of what's possible await your discovery.*
 
 <img src="https://github.com/user-attachments/assets/f5929092-e75f-426e-aeea-73d064ea1735" alt="Screenshot 2025-01-04 at 3 42 35 PM" width="700">
-=======
-**“There is someone for you… in the future.”**
-
----
-
-Step through. The boundaries of what’s possible await your discovery.
-
-<img src="https://github.com/user-attachments/assets/f5929092-e75f-426e-aeea-73d064ea1735" alt="Screenshot 2025-01-04 at 3 42 35 PM" width="700">
->>>>>>> b7f39ceeba5917fb56d0af4afdfcf7ef34733df6
